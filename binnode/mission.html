@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Bin</title>
+    <style>
+        .set1 {
+            position: absolute;
+            margin-left: 580px;
+            position: absolute;
+            font-size:30px;
+        }
+        .set2 {
+            position: absolute;
+            margin-left: 660px;
+            margin-top: 60px;
+            font-size: 30px;
+        }
+        .set3 {
+            position: absolute;
+            margin-left: 770px;
+            font-size:30px;
+        }
+        .head{
+            background-color:saddlebrown;
+            text-align:center;
+            font-size:80px;
+            color:black;
+        }
+        .tree {
+            color: green;
+            width: 1200px;
+            height: 400px;
+            font-size: 30px;
+        }
+        .left {
+            margin-left:0px;
+            width: 200px; /* Set a specific width */
+            padding: 8px 12px; /* Add padding */
+            margin-top: 60px; /* Add bottom margin */
+            border: 1px solid #ccc; /* Define border */
+            border-radius: 4px; /* Round the corners */
+            font-family: Arial, sans-serif; /* Set font family */
+            font-size: 16px; /* Set font size */
+            color: #333; /* Set text color */
+        }
+        .right {
+            margin-left:500px;
+            width: 200px; /* Set a specific width */
+            padding: 8px 12px; /* Add padding */
+            margin-top: 60px; /* Add bottom margin */
+            border: 1px solid #ccc; /* Define border */
+            border-radius: 4px; /* Round the corners */
+            font-family: Arial, sans-serif; /* Set font family */
+            font-size: 16px; /* Set font size */
+            color: #333; /* Set text color */
+        }
+    </style>
+</head>
+<body style="background-color:grey;">
+    <div class="head">
+        BinNode productions!
+    </div>
+    <div id="1000" class="tree">
+    </div>
+    <button style="margin-left:200px;">left</button>
+    <input type="number" class="left" id="255" name="left">
+    <div class="set1" onclick="set_tree1(root,.5),buildtree(root,750,10,300)">probability</div>
+    <div class="set2" onclick="set_tree2(root,2),buildtree(root,750,10,300)">powers of 2</div>
+    <div class="set3" onclick="set_tree3(root,2,1),buildtree(root,750,10,300)">all id's</div>
+    <input type="number" class="right" id="256" name="right">
+    <button>right</button>
+    <script src="mission.js"></script>
+</body>
+
+</html>
